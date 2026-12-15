@@ -7,12 +7,11 @@ for i in range(no_of_ele):
     element = int(input("enter element : "))
     l.append(element)
 k = int(input("enter number of positions : "))
-k = k % len(l)
+
 if len(l) == 0:
     print(l)
 else:
     k = k % len(l)
-
-end=l[len(l)-k::]
-start=l[:len(l)-k]
-print(end+start)
+    end = l[len(l)-k:]
+    start = l[:len(l)-k]
+    print(end + start)
