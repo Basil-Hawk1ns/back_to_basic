@@ -7,4 +7,4 @@ for i in range(no_of_ele):
     element = int(input("enter element : "))
     l.append(element)
 for j in l:
-    print(j,sep="/n")
+    print(j)
