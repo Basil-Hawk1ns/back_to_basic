@@ -8,4 +8,4 @@ b=a.copy()
 print(b)
 b=a
 b["x"]=3
-print(b)
+print(a)
